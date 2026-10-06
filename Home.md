@@ -17,5 +17,5 @@ Los 10 ítems estándar del cuestionario SUS se evalúan mediante una escala Lik
 9. I felt very confident using the system.
 10. I needed to learn a lot of things before I could get going with this system.
 
-En este 
+El objetivo de este repositorio es presentar el proceso de traducción y adaptación cultural del cuestionario SUS (System Usability Scale) de su versión original en inglés al idioma español.
 
