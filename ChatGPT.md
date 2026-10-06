@@ -1,1 +1,1 @@
-_ChatGPT ._ _Fecha de ejecución: 6 de octubre de 2026._
+_ChatGPT GPT-5.5 Thinking._ _Fecha de ejecución: 6 de octubre de 2026._
