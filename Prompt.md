@@ -14,6 +14,7 @@ Conserva, en la medida de lo posible, el significado, intención, tono y estruct
 No agregues explicaciones, interpretaciones, comentarios metodológicos ni justificaciones sobre las traducciones.
 
 CRITERIOS DE TRADUCCIÓN
+
 Utiliza un español natural y comprensible.
 Prioriza la equivalencia semántica sobre una traducción palabra por palabra.
 Evita introducir conceptos que no estén presentes en el texto original.
@@ -22,6 +23,7 @@ Traduce cada ítem de manera independiente, pero procurando mantener consistenci
 Mantén el mismo tono, la estructura de la oración y la perspectiva (primera persona, condicionales, etc.) del original.
 
 FORMATO DE RESPUESTA
+
 Devuelve únicamente una lista numerada con los ítems traducidos al español, respetando el orden original.
 No incluyas el texto original en inglés, explicaciones, notas, referencias ni comentarios adicionales.
 
