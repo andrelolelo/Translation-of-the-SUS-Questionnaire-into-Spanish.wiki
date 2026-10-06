@@ -10,8 +10,8 @@ NO busques ni utilices traducciones existentes de estos ítems.
 NO compares tu traducción con versiones previamente publicadas en español. Básate única y exclusivamente en el análisis lingüístico, sintáctico y semántico del texto en inglés que te entrego.
 NO adaptes la traducción basándote en una versión oficial, validada o publicada anteriormente.
 Basa tu respuesta únicamente en el significado lingüístico de los textos en inglés que te proporcionaré y en tus conocimientos generales del idioma inglés y español.
-Conserva, en la medida de lo posible, el significado, intención, tono y estructura conceptual de cada ítem.`````````
-No agregues explicaciones, interpretaciones, comentarios metodológicos ni justificaciones sobre las traducciones.`````````
+Conserva, en la medida de lo posible, el significado, intención, tono y estructura conceptual de cada ítem.
+No agregues explicaciones, interpretaciones, comentarios metodológicos ni justificaciones sobre las traducciones.
 
 CRITERIOS DE TRADUCCIÓN
 Utiliza un español natural y comprensible.
