@@ -1,0 +1,1 @@
+Welcome to the Translation-of-the-SUS-Questionnaire-into-Spanish wiki!
