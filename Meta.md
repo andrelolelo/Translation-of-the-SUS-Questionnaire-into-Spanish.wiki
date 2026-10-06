@@ -1,3 +1,5 @@
+_Meta Muse Spark._ _Fecha de ejecución: 6 de octubre de 2026._
+
 1. Creo que me gustaría usar este sistema con frecuencia.
 2. Encontré el sistema innecesariamente complejo.
 3. Pensé que el sistema era fácil de usar.
